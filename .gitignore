@@ -1,0 +1,85 @@
+# --------------------
+# Python
+# --------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pdb
+*.tmp
+*.log
+
+# Byte-compiled / optimized / DLL files
+*.pyc
+*.pyo
+*.pyd
+
+# Distribution / packaging
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+*.egg
+
+# --------------------
+# Environment files
+# --------------------
+.env
+.env.* 
+*.env
+
+# Virtual environments
+venv/
+.venv/
+ENV/
+env/
+env.bak/
+venv.bak/
+
+# --------------------
+# VSCode / IDE
+# --------------------
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# --------------------
+# OS generated files
+# --------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --------------------
+# Logs
+# --------------------
+*.log
+
+# --------------------
+# Cache / Artifacts
+# --------------------
+.cache/
+.mypy_cache/
+.pytest_cache/
+coverage/
+htmlcov/
+
+# --------------------
+# Jupyter notebooks
+# --------------------
+.ipynb_checkpoints
+
+# --------------------
+# LangChain / LangGraph
+# --------------------
+.lc/
+checkpoints/
